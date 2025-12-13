@@ -1,8 +1,9 @@
 from bertopic import BERTopic
 from preprocess import extract_transform_load_pipeline
-from langchain_ollama import ChatOllama, OllamaEmbeddings
+from sklearn.feature_extraction.text import CountVectorizer
+from sentence_transformers import SentenceTransformer
+import warnings
 import os
-
 """
 Clustering Algorithm To Recognize Text Similarity
 
@@ -21,11 +22,23 @@ For Evaluating Cluster Label Quality
 """
 
 if __name__ == "__main__":
-    downloads_path = os.path.join(os.path.expanduser("~"), "Downloads")
-    db = extract_transform_load_pipeline(downloads_path)    
+    warnings.filterwarnings("ignore")
+    downloads_path = os.path.join(os.path.expanduser("~"), "Documents")
+    db = extract_transform_load_pipeline(downloads_path, summarize=True)  
     
-    docx_contents = [doc.metadata["name"] + doc.page_content for doc in db]
-    topic_model = BERTopic()
+    embedding_model = SentenceTransformer("all-mpnet-base-v2")
+    
+    # Removes the stop words and sets ngram range from 1 <-> 2 
+    vectorizer_model = CountVectorizer(
+        stop_words="english",
+        ngram_range=(1, 2),
+        max_df=0.95
+    )  
+    
+    docx_contents = [f"{doc.metadata["name"]}{doc.page_content}" for doc in db]
+    
+    topic_model = BERTopic(embedding_model=embedding_model,
+                           vectorizer_model=vectorizer_model)
     
     topics, probs = topic_model.fit_transform(docx_contents)
     print(topic_model.get_document_info(docx_contents))
