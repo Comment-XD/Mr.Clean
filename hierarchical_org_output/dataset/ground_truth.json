@@ -1,0 +1,72 @@
+{
+  "categories": {
+    "abstract_algebra": [
+      "mmlu_abstract-algebra_000.txt",
+      "mmlu_abstract-algebra_001.md",
+      "mmlu_abstract-algebra_002.docx",
+      "mmlu_abstract-algebra_003.txt",
+      "mmlu_abstract-algebra_004.md",
+      "mmlu_abstract-algebra_005.docx",
+      "mmlu_abstract-algebra_006.txt",
+      "mmlu_abstract-algebra_007.md",
+      "mmlu_abstract-algebra_008.docx",
+      "mmlu_abstract-algebra_009.txt"
+    ],
+    "anatomy": [
+      "mmlu_anatomy_000.md",
+      "mmlu_anatomy_001.docx",
+      "mmlu_anatomy_002.txt",
+      "mmlu_anatomy_003.md",
+      "mmlu_anatomy_004.docx",
+      "mmlu_anatomy_005.txt",
+      "mmlu_anatomy_006.md",
+      "mmlu_anatomy_007.docx",
+      "mmlu_anatomy_008.txt",
+      "mmlu_anatomy_009.md"
+    ],
+    "college_computer_science": [
+      "mmlu_college-computer-science_000.docx",
+      "mmlu_college-computer-science_001.txt",
+      "mmlu_college-computer-science_002.md",
+      "mmlu_college-computer-science_003.docx",
+      "mmlu_college-computer-science_004.txt",
+      "mmlu_college-computer-science_005.md",
+      "mmlu_college-computer-science_006.docx",
+      "mmlu_college-computer-science_007.txt",
+      "mmlu_college-computer-science_008.md",
+      "mmlu_college-computer-science_009.docx"
+    ]
+  },
+  "file_to_category": {
+    "mmlu_abstract-algebra_000.txt": "abstract_algebra",
+    "mmlu_abstract-algebra_001.md": "abstract_algebra",
+    "mmlu_abstract-algebra_002.docx": "abstract_algebra",
+    "mmlu_abstract-algebra_003.txt": "abstract_algebra",
+    "mmlu_abstract-algebra_004.md": "abstract_algebra",
+    "mmlu_abstract-algebra_005.docx": "abstract_algebra",
+    "mmlu_abstract-algebra_006.txt": "abstract_algebra",
+    "mmlu_abstract-algebra_007.md": "abstract_algebra",
+    "mmlu_abstract-algebra_008.docx": "abstract_algebra",
+    "mmlu_abstract-algebra_009.txt": "abstract_algebra",
+    "mmlu_anatomy_000.md": "anatomy",
+    "mmlu_anatomy_001.docx": "anatomy",
+    "mmlu_anatomy_002.txt": "anatomy",
+    "mmlu_anatomy_003.md": "anatomy",
+    "mmlu_anatomy_004.docx": "anatomy",
+    "mmlu_anatomy_005.txt": "anatomy",
+    "mmlu_anatomy_006.md": "anatomy",
+    "mmlu_anatomy_007.docx": "anatomy",
+    "mmlu_anatomy_008.txt": "anatomy",
+    "mmlu_anatomy_009.md": "anatomy",
+    "mmlu_college-computer-science_000.docx": "college_computer_science",
+    "mmlu_college-computer-science_001.txt": "college_computer_science",
+    "mmlu_college-computer-science_002.md": "college_computer_science",
+    "mmlu_college-computer-science_003.docx": "college_computer_science",
+    "mmlu_college-computer-science_004.txt": "college_computer_science",
+    "mmlu_college-computer-science_005.md": "college_computer_science",
+    "mmlu_college-computer-science_006.docx": "college_computer_science",
+    "mmlu_college-computer-science_007.txt": "college_computer_science",
+    "mmlu_college-computer-science_008.md": "college_computer_science",
+    "mmlu_college-computer-science_009.docx": "college_computer_science"
+  }
+}

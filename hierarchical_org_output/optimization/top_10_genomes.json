@@ -1,0 +1,114 @@
+{
+  "top_genomes": [
+    {
+      "rank": 1,
+      "genome_id": "gen0_45777",
+      "generation": 0,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 2,
+      "genome_id": "gen0_45777",
+      "generation": 0,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 3,
+      "genome_id": "gen1_25305",
+      "generation": 1,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 4,
+      "genome_id": "gen0_45777",
+      "generation": 0,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 5,
+      "genome_id": "gen1_25305",
+      "generation": 1,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 6,
+      "genome_id": "gen2_70692",
+      "generation": 2,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 7,
+      "genome_id": "gen2_99084",
+      "generation": 2,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 8,
+      "genome_id": "gen2_54425",
+      "generation": 2,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 9,
+      "genome_id": "gen2_28888",
+      "generation": 2,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    },
+    {
+      "rank": 10,
+      "genome_id": "gen2_47841",
+      "generation": 2,
+      "fitness": 73.35814190307961,
+      "silhouette_l2": 0.31127724051475525,
+      "coverage_l2": 0.8571428571428571,
+      "modularity_l2": 0.5622235831569059,
+      "depth": 3,
+      "constraints_satisfied": true
+    }
+  ]
+}

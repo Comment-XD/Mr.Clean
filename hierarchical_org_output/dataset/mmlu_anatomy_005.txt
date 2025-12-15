@@ -1,0 +1,9 @@
+Question: A patient suffers a broken neck with damage to the spinal cord at the level of the sixth cervical vertebra.
+
+Options:
+A) They will be unable to breathe without life support.
+B) They will only be able to breathe quietly.
+C) It is impossible to predict an effect on breathing.
+D) Breathing will be unaffected.
+
+Correct Answer: B) They will only be able to breathe quietly.

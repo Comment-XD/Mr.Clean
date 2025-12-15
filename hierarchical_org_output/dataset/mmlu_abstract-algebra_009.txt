@@ -1,0 +1,9 @@
+Question: Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^3 + 2x + 2 in Z_7
+
+Options:
+A) 1
+B) 2
+C) 2,3
+D) 6
+
+Correct Answer: C) 2,3

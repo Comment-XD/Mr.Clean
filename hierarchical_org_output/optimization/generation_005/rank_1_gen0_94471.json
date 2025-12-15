@@ -1,0 +1,47 @@
+{
+  "genome": {
+    "tau_min": 0.08951259386550778,
+    "tau_max": 0.2553031386593495,
+    "n_grid": 8,
+    "alpha": 0.5671603657548964,
+    "beta": 0.11142005086384103,
+    "gamma_weight": 0.3214195833812626,
+    "d_target": 3,
+    "s_min": 2,
+    "s_max": 10,
+    "q_min": 0.3994511069536789,
+    "n_levels": 2,
+    "resolution_param_1": 0.7303993671222639,
+    "resolution_param_2": 11.50437367851319,
+    "min_community_size": 3,
+    "n_iterations": 14,
+    "generation": 0,
+    "genome_id": "gen0_94471"
+  },
+  "metrics": {
+    "silhouette_l1": 0.0,
+    "silhouette_l2": 0.0,
+    "coverage_l1": 0.0,
+    "coverage_l2": 0.0,
+    "modularity_l1": 0.0,
+    "modularity_l2": 0.0
+  },
+  "hierarchy": {
+    "actual_depth": 0,
+    "n_communities_l1": 0,
+    "n_communities_l2": 0
+  },
+  "constraints": {
+    "depth_satisfied": false,
+    "cohesion_satisfied": false,
+    "all_satisfied": false
+  },
+  "performance": {
+    "fitness_score": 0.0,
+    "evaluation_time": 0.00938105583190918
+  },
+  "metadata": {
+    "timestamp": "2025-12-15T15:25:32.974777",
+    "generation": 0
+  }
+}

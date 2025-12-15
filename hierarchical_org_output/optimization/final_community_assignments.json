@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "genome_id": "gen0_45777",
+    "fitness_score": 73.35814190307961,
+    "tau_threshold": 0.27708959816714024,
+    "n_files": 30,
+    "depth": 3
+  },
+  "files": [
+    {
+      "filename": "mmlu_abstract-algebra_000.txt",
+      "file_id": 0,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_001.md",
+      "file_id": 1,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_002.docx",
+      "file_id": 2,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_003.txt",
+      "file_id": 3,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_004.md",
+      "file_id": 4,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_005.docx",
+      "file_id": 5,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_006.txt",
+      "file_id": 6,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_007.md",
+      "file_id": 7,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_008.docx",
+      "file_id": 8,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_abstract-algebra_009.txt",
+      "file_id": 9,
+      "subject": "abstract_algebra",
+      "communities": {
+        "level_1": 1,
+        "level_2": 1
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_000.md",
+      "file_id": 10,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_001.docx",
+      "file_id": 11,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_002.txt",
+      "file_id": 12,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_003.md",
+      "file_id": 13,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_004.docx",
+      "file_id": 14,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_005.txt",
+      "file_id": 15,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_006.md",
+      "file_id": 16,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_007.docx",
+      "file_id": 17,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_008.txt",
+      "file_id": 18,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_anatomy_009.md",
+      "file_id": 19,
+      "subject": "anatomy",
+      "communities": {
+        "level_1": 2,
+        "level_2": 2
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_000.docx",
+      "file_id": 20,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_001.txt",
+      "file_id": 21,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_002.md",
+      "file_id": 22,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_003.docx",
+      "file_id": 23,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_004.txt",
+      "file_id": 24,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_005.md",
+      "file_id": 25,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_006.docx",
+      "file_id": 26,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_007.txt",
+      "file_id": 27,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_008.md",
+      "file_id": 28,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    },
+    {
+      "filename": "mmlu_college-computer-science_009.docx",
+      "file_id": 29,
+      "subject": "college_computer_science",
+      "communities": {
+        "level_1": 0,
+        "level_2": 0
+      }
+    }
+  ],
+  "hierarchy": {
+    "level_1": [
+      {
+        "community_id": 0,
+        "size": 10,
+        "members": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "subject_distribution": {
+          "college_computer_science": 10
+        }
+      },
+      {
+        "community_id": 1,
+        "size": 10,
+        "members": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "subject_distribution": {
+          "abstract_algebra": 10
+        }
+      },
+      {
+        "community_id": 2,
+        "size": 10,
+        "members": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "subject_distribution": {
+          "anatomy": 10
+        }
+      }
+    ],
+    "level_2": [
+      {
+        "community_id": 0,
+        "size": 10,
+        "members": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "subject_distribution": {
+          "college_computer_science": 10
+        }
+      },
+      {
+        "community_id": 1,
+        "size": 10,
+        "members": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "subject_distribution": {
+          "abstract_algebra": 10
+        }
+      },
+      {
+        "community_id": 2,
+        "size": 10,
+        "members": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "subject_distribution": {
+          "anatomy": 10
+        }
+      }
+    ]
+  }
+}

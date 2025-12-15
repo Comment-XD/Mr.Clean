@@ -1,0 +1,47 @@
+{
+  "genome": {
+    "tau_min": 0.26058830446733033,
+    "tau_max": 0.28832802589188683,
+    "n_grid": 14,
+    "alpha": 0.5151131304046482,
+    "beta": 0.2784691125396904,
+    "gamma_weight": 0.20641775705566132,
+    "d_target": 3,
+    "s_min": 3,
+    "s_max": 8,
+    "q_min": 0.34879497417799016,
+    "n_levels": 2,
+    "resolution_param_1": 0.3177933887208666,
+    "resolution_param_2": 1.5458775063705212,
+    "min_community_size": 2,
+    "n_iterations": 13,
+    "generation": 8,
+    "genome_id": "gen8_34214"
+  },
+  "metrics": {
+    "silhouette_l1": 0.25541067123413086,
+    "silhouette_l2": -0.028945140540599823,
+    "coverage_l1": 0.9933333333333333,
+    "coverage_l2": 0.46,
+    "modularity_l1": 0.429196783269669,
+    "modularity_l2": 0.27662835815378056
+  },
+  "hierarchy": {
+    "actual_depth": 3,
+    "n_communities_l1": 2,
+    "n_communities_l2": 14
+  },
+  "constraints": {
+    "depth_satisfied": true,
+    "cohesion_satisfied": false,
+    "all_satisfied": false
+  },
+  "performance": {
+    "fitness_score": 4.992282515163851,
+    "evaluation_time": 0.010890007019042969
+  },
+  "metadata": {
+    "timestamp": "2025-12-15T13:29:42.464615",
+    "generation": 8
+  }
+}

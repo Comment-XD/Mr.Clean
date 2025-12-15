@@ -1,0 +1,43 @@
+{
+  "level_1": {
+    "n_communities": 3,
+    "silhouette": 0.31127724051475525,
+    "coverage": 0.8571428571428571,
+    "modularity": 0.5622235831569059,
+    "community_sizes": {
+      "min": 10,
+      "max": 10,
+      "mean": 10.0,
+      "std": 0.0,
+      "median": 10.0,
+      "distribution": [
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  "level_2": {
+    "n_communities": 3,
+    "silhouette": 0.31127724051475525,
+    "coverage": 0.8571428571428571,
+    "modularity": 0.5622235831569059,
+    "community_sizes": {
+      "min": 10,
+      "max": 10,
+      "mean": 10.0,
+      "std": 0.0,
+      "median": 10.0,
+      "distribution": [
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  "hierarchy": {
+    "depth": 3,
+    "n_levels": 2,
+    "total_files": 30
+  }
+}

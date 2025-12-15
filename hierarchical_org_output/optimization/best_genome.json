@@ -1,0 +1,19 @@
+{
+  "tau_min": 0.14833274095218346,
+  "tau_max": 0.27708959816714024,
+  "n_grid": 11,
+  "alpha": 0.5013232921198757,
+  "beta": 0.22126192282349783,
+  "gamma_weight": 0.2774147850566264,
+  "d_target": 3,
+  "s_min": 2,
+  "s_max": 10,
+  "q_min": 0.34042321612411713,
+  "n_levels": 2,
+  "resolution_param_1": 0.7280244680357459,
+  "resolution_param_2": 1.5971764937707684,
+  "min_community_size": 3,
+  "n_iterations": 14,
+  "generation": 0,
+  "genome_id": "gen0_45777"
+}
